@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AS Studio | Alessandro Sciutto</title>
+
+<meta name="description" content="Portfolio professionale di Alessandro Sciutto">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav class="navbar">
+
+<a href="#home" class="logo">
+<img src="immagini/logo.png" alt="AS Studio">
+</a>
+
+<ul class="menu">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">Chi sono</a></li>
+<li><a href="#services">Servizi</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#curriculum">Curriculum</a></li>
+<li><a href="#contact">Contatti</a></li>
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section id="home" class="hero">
+
+<div class="hero-overlay">
+
+<div class="container hero-grid">
+
+<div class="hero-text">
+
+<span class="hero-small">
+GRAPHIC DESIGNER • COMUNICAZIONE VISIVA
+</span>
+
+<h1>
+Progetto la tua
+<span>identità visiva</span>
+con creatività e precisione.
+</h1>
+
+<p>
+Da oltre 25 anni realizzo cataloghi editoriali,
+brand identity, decorazioni,
+pubblicità e grafica professionale.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#portfolio" class="btn-gold">
+Portfolio
+</a>
+
+<a href="#contact" class="btn-dark">
+Contattami
+</a>
+
+</div>
+
+<div class="hero-stats">
+
+<div>
+<h2>25+</h2>
+<p>Anni</p>
+</div>
+
+<div>
+<h2>300+</h2>
+<p>Progetti</p>
+</div>
+
+<div>
+<h2>100+</h2>
+<p>Cataloghi</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="immagini/logo.png" alt="AS Studio">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================
+CHI SONO
+========================================== -->
+
+<section id="about" class="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div class="about-image">
+
+                <img src="immagini/logo.png" alt="Alessandro Sciutto">
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-subtitle">
+                    CHI SONO
+                </span>
+
+                <h2>
+                    Trasformo le idee in comunicazione visiva.
+                </h2>
+
+                <p>
+                    Mi chiamo <strong>Alessandro Sciutto</strong> e da oltre
+                    25 anni mi occupo di progettazione grafica,
+                    comunicazione visiva e prestampa.
+                </p>
+
+                <p>
+                    Ho collaborato con aziende, studi grafici e
+                    professionisti realizzando cataloghi,
+                    brochure, campagne pubblicitarie,
+                    packaging, identità visive
+                    e materiali destinati alla stampa.
+                </p>
+
+                <p>
+                    Ogni progetto nasce dall'ascolto delle esigenze
+                    del cliente e viene seguito in ogni fase,
+                    dall'idea iniziale fino alla consegna
+                    dei file esecutivi.
+                </p>
+
+                <p>
+                    Credo che una buona grafica non debba essere
+                    solo bella, ma soprattutto efficace,
+                    coerente e capace di valorizzare
+                    l'identità di un'azienda.
+                </p>
+
+                <div class="about-list">
+
+                    <div>✔ Brand Identity</div>
+
+                    <div>✔ Cataloghi Editoriali</div>
+
+                    <div>✔ Comunicazione Aziendale</div>
+
+                    <div>✔ Prestampa Professionale</div>
+
+                    <div>✔ Packaging</div>
+
+                    <div>✔ Interior Graphics</div>
+
+                </div>
+
+                <div class="about-buttons">
+
+                    <a href="#portfolio" class="btn-gold">
+                        Guarda il Portfolio
+                    </a>
+
+                    <a href="#curriculum" class="btn-dark">
+                        Scarica il Curriculum
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+NUMERI
+========================================== -->
+
+<section class="numbers">
+
+    <div class="container">
+
+        <div class="numbers-grid">
+
+            <div class="number-card">
+
+                <h2>25+</h2>
+
+                <p>Anni di esperienza</p>
+
+            </div>
+
+            <div class="number-card">
+
+                <h2>300+</h2>
+
+                <p>Progetti realizzati</p>
+
+            </div>
+
+            <div class="number-card">
+
+                <h2>100+</h2>
+
+                <p>Cataloghi impaginati</p>
+
+            </div>
+
+            <div class="number-card">
+
+                <h2>1000+</h2>
+
+                <p>File inviati in stampa</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+SERVIZI
+========================================== -->
+
+<section id="services" class="services">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>SERVIZI</span>
+
+            <h2>
+                Esperienza, creatività e precisione
+                al servizio della tua comunicazione.
+            </h2>
+
+            <p>
+
+                Realizzo progetti grafici curati nei minimi dettagli,
+                dalla progettazione alla consegna dei file pronti
+                per la stampa o la pubblicazione digitale.
+
+            </p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+
+                <div class="service-icon">🎨</div>
+
+                <h3>Graphic Design</h3>
+
+                <p>
+
+                    Progettazione grafica per aziende,
+                    professionisti e attività commerciali.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">📚</div>
+
+                <h3>Editorial Design</h3>
+
+                <p>
+
+                    Cataloghi, brochure,
+                    company profile,
+                    listini e riviste.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">🖨️</div>
+
+                <h3>Prestampa</h3>
+
+                <p>
+
+                    Preparazione professionale
+                    dei file per stampa offset,
+                    digitale e grande formato.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">🏷️</div>
+
+                <h3>Brand Identity</h3>
+
+                <p>
+
+                    Creazione loghi,
+                    immagine coordinata
+                    e identità aziendale.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">📦</div>
+
+                <h3>Packaging</h3>
+
+                <p>
+
+                    Studio grafico di
+                    confezioni, etichette
+                    e packaging personalizzato.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">🏠</div>
+
+                <h3>Interior Graphics</h3>
+
+                <p>
+
+                    Decorazioni per pareti,
+                    cucine, bagni,
+                    showroom e negozi.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">📢</div>
+
+                <h3>Pubblicità</h3>
+
+                <p>
+
+                    Manifesti,
+                    volantini,
+                    campagne ADV
+                    e comunicazione aziendale.
+
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <div class="service-icon">💻</div>
+
+                <h3>Web Design</h3>
+
+                <p>
+
+                    Landing page,
+                    portfolio online
+                    e siti web responsive.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+PORTFOLIO
+========================================== -->
+
+<section id="portfolio" class="portfolio">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>PORTFOLIO</span>
+
+            <h2>I miei lavori</h2>
+
+            <p>
+
+                Una selezione di progetti realizzati
+                negli ultimi anni.
+
+            </p>
+
+        </div>
+
+        <div class="portfolio-grid">
+<!-- ===== BRAND ===== -->
+
+<div class="portfolio-box">
+    <img src="immagini/brand/BRAND10.png" alt="Brand Identity">
+    <div class="portfolio-info">
+        <h3>Brand Identity</h3>
+        <p>Studio del marchio</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/brand/BRAND13.png" alt="Logo Design">
+    <div class="portfolio-info">
+        <h3>Logo Design</h3>
+        <p>Immagine coordinata</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/brand/BRAND23.png" alt="Corporate Identity">
+    <div class="portfolio-info">
+        <h3>Corporate Identity</h3>
+        <p>Comunicazione visiva</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/brand/BRAND24.png" alt="Packaging">
+    <div class="portfolio-info">
+        <h3>Packaging</h3>
+        <p>Grafica coordinata</p>
+    </div>
+</div>
+
+<!-- ===== CATALOGHI ===== -->
+
+<div class="portfolio-box">
+    <img src="immagini/cataloghi/CATALOGHI14.png" alt="Catalogo">
+    <div class="portfolio-info">
+        <h3>Cataloghi</h3>
+        <p>Impaginazione editoriale</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/cataloghi/CATALOGHI15.png" alt="Brochure">
+    <div class="portfolio-info">
+        <h3>Brochure</h3>
+        <p>Grafica professionale</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/cataloghi/CATALOGHI18.png" alt="Company Profile">
+    <div class="portfolio-info">
+        <h3>Company Profile</h3>
+        <p>Editorial Design</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/cataloghi/CATALOGHI19.png" alt="Catalogo Prodotto">
+    <div class="portfolio-info">
+        <h3>Catalogo Prodotto</h3>
+        <p>Layout professionale</p>
+    </div>
+</div>
+<!-- ==========================
+DECORAZIONI
+========================== -->
+
+<div class="portfolio-box">
+    <img src="immagini/decorazioni/DECORAZIONI1.png" alt="Decorazione">
+    <div class="portfolio-info">
+        <h3>Decorazione d'Interni</h3>
+        <p>Personalizzazione ambienti</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/decorazioni/DECORAZIONI2.png" alt="Decorazione">
+    <div class="portfolio-info">
+        <h3>Interior Graphics</h3>
+        <p>Grafica per ambienti</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/decorazioni/DECORAZIONI3.png" alt="Decorazione">
+    <div class="portfolio-info">
+        <h3>Cucine</h3>
+        <p>Decorazioni personalizzate</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/decorazioni/DECORAZIONI4.png" alt="Decorazione">
+    <div class="portfolio-info">
+        <h3>Bagni</h3>
+        <p>Grafica per interni</p>
+    </div>
+</div>
+
+<!-- ==========================
+PUBBLICITÀ
+========================== -->
+
+<div class="portfolio-box">
+    <img src="immagini/pubblicità/PUBBLICITA1.png" alt="Pubblicità">
+    <div class="portfolio-info">
+        <h3>Campagna ADV</h3>
+        <p>Comunicazione aziendale</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/pubblicità/PUBBLICITA2.png" alt="Pubblicità">
+    <div class="portfolio-info">
+        <h3>Brochure</h3>
+        <p>Materiale promozionale</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/pubblicità/PUBBLICITA3.png" alt="Pubblicità">
+    <div class="portfolio-info">
+        <h3>Advertising</h3>
+        <p>Grafica pubblicitaria</p>
+    </div>
+</div>
+
+<div class="portfolio-box">
+    <img src="immagini/pubblicità/PUBBLICITA4.png" alt="Pubblicità">
+    <div class="portfolio-info">
+        <h3>Marketing</h3>
+        <p>Comunicazione visiva</p>
+    </div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================
+CURRICULUM
+========================================== -->
+
+<section id="curriculum" class="curriculum">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>CURRICULUM</span>
+
+            <h2>Esperienza e competenze professionali</h2>
+
+            <p>
+                Puoi scaricare il mio Curriculum Vitae
+                in formato PDF.
+            </p>
+
+            <a href="documenti/CURRICULUM Sciutto 2024.pdf"
+               class="btn-gold"
+               download>
+
+                Scarica il Curriculum
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+CONTATTI
+========================================== -->
+
+<section id="contact" class="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span>CONTATTI</span>
+
+            <h2>Parliamo del tuo prossimo progetto</h2>
+
+            <p>
+                Hai un'idea da sviluppare?
+                Contattami senza impegno.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+
+                <h3>📱 WhatsApp</h3>
+
+                <a href="https://wa.me/393284566846" target="_blank">
+
+                    +39 328 456 6846
+
+                </a>
+
+            </div>
+
+            <div class="contact-card">
+
+                <h3>✉️ Email</h3>
+
+                <a href="mailto:ale.tandg@tiscali.it">
+
+                    ale.tandg@tiscali.it
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+FOOTER
+========================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <img src="immagini/logo.png"
+             class="footer-logo"
+             alt="AS Studio">
+
+        <h3>AS Studio</h3>
+
+        <p>
+
+            Graphic Design • Brand Identity • Editorial Design • Prestampa
+
+        </p>
+
+        <p>
+
+            © 2025 Alessandro Sciutto
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ==========================================
+WHATSAPP FISSO
+========================================== -->
+
+<a href="https://wa.me/393284566846"
+   class="whatsapp"
+   target="_blank"
+   aria-label="WhatsApp">
+
+    💬
+
+</a>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
